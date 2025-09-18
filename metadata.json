@@ -1,0 +1,5 @@
+{
+  "name": "Nhận dạng cây trồng",
+  "description": "An application that identifies a plant from an image, providing its name and common planting methods using the Gemini API.",
+  "requestFramePermissions": []
+}
